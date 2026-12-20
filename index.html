@@ -56,30 +56,27 @@
       border-bottom: 1px solid var(--rule);
     }
     ol.work a {
-      display: grid;
-      grid-template-columns: 132px 1fr;
-      gap: 4px 12px;
+      display: block;
+      overflow: hidden;
       padding: 18px 0;
       color: inherit;
       text-decoration: none;
     }
     ol.work .n {
-      grid-column: 2;
-      grid-row: 1;
+      display: block;
       font-family: "Courier New", Courier, monospace;
       font-size: 0.85rem;
       color: var(--muted);
-      padding-top: 5px;
+      line-height: 1.4;
     }
     ol.work .title {
-      grid-column: 2;
-      grid-row: 2;
+      display: block;
+      margin-top: 2px;
       font-size: 1.15rem;
       color: var(--ink);
     }
     ol.work .desc {
-      grid-column: 2;
-      grid-row: 3;
+      display: block;
       color: var(--muted);
       font-size: 0.97rem;
     }
@@ -91,8 +88,8 @@
     }
     ol.work a:focus-visible { outline: none; }
     ol.work .thumb {
-      grid-column: 1;
-      grid-row: 1;
+      float: left;
+      margin: 2px 16px 6px 0;
       display: block;
       width: 132px;
       height: auto;
@@ -101,7 +98,6 @@
       object-position: left top;
       border-radius: 4px;
       border: 1px solid var(--rule);
-      align-self: start;
     }
     h1 { position: relative; padding-bottom: 14px; }
     h1::after {
