@@ -145,6 +145,28 @@
       }
       ol.work li:hover { background: rgba(255, 255, 255, 0.04); }
     }
+    ol.work {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px 28px;
+      border-top: 0;
+      padding-top: 4px;
+    }
+    ol.work li { border-bottom: 0; background: none; }
+    ol.work li::before { display: none; }
+    ol.work li:hover { background: none; }
+    ol.work li:hover a { transform: translateY(-3px); }
+    ol.work a { padding: 0; }
+    ol.work .thumb {
+      float: none;
+      margin: 0 0 14px;
+      width: 100%;
+      border-radius: 6px;
+    }
+    ol.work li:hover .thumb { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); }
+    @media (max-width: 480px) {
+      ol.work { grid-template-columns: 1fr; }
+    }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; }
     }
