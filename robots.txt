@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wibolton.github.io/sitemap.xml
+Sitemap: https://wibolton.github.io/sitemap-index.xml
 Sitemap: https://wibolton.github.io/sitemap.txt
