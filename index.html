@@ -85,6 +85,17 @@
       text-underline-offset: 3px;
     }
     ol.work a:focus-visible { outline: none; }
+    ol.work .thumb {
+      grid-column: 1 / -1;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: left top;
+      border-radius: 6px;
+      border: 1px solid var(--rule);
+      margin-bottom: 6px;
+    }
     h1 { position: relative; padding-bottom: 14px; }
     h1::after {
       content: "";
@@ -165,6 +176,7 @@
     <ol class="work">
       <li>
         <a href="https://www.shouldipaymystudentloan.co.uk/">
+          <img class="thumb" src="img/loan.png" width="1200" height="750" loading="lazy" alt="Screenshot of the student loan calculator">
           <span class="n">01</span>
           <span class="title">Should I Pay My Student Loan?</span>
           <span class="desc">A UK calculator comparing repaying a student loan with investing the money instead.</span>
@@ -172,6 +184,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/turing-lab/">
+          <img class="thumb" src="img/turing-lab.png" width="1200" height="750" loading="lazy" alt="Screenshot of the Turing Lab">
           <span class="n">02</span>
           <span class="title">Turing Lab</span>
           <span class="desc">An interactive explainer of how Turing patterns form.</span>
@@ -179,6 +192,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/word-chain/">
+          <img class="thumb" src="img/word-chain.png" width="1200" height="750" loading="lazy" alt="Screenshot of Word Chain">
           <span class="n">03</span>
           <span class="title">Word Chain</span>
           <span class="desc">Change one letter at a time and play a word chain against the computer.</span>
@@ -186,6 +200,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/flight-lab/">
+          <img class="thumb" src="img/flight-lab.png" width="1200" height="750" loading="lazy" alt="Screenshot of Flight Lab">
           <span class="n">04</span>
           <span class="title">Flight Lab</span>
           <span class="desc">The maths of how a frisbee flies, with simulations you can throw yourself.</span>
