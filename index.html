@@ -51,10 +51,6 @@
       list-style: none;
       margin: 0;
       padding: 0;
-      border-top: 1px solid var(--rule);
-    }
-    ol.work li {
-      border-bottom: 1px solid var(--rule);
     }
     ol.work a {
       display: block;
@@ -87,12 +83,8 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
-    ol.work a:focus-visible { outline: none; }
     ol.work .thumb {
-      float: left;
-      margin: 2px 16px 6px 0;
       display: block;
-      width: 132px;
       height: auto;
       aspect-ratio: 1 / 1;
       object-fit: cover;
@@ -112,26 +104,10 @@
       background: linear-gradient(90deg, var(--accent), #d98b3a, #3a8f7b);
     }
     ol.work li { position: relative; transition: background 0.2s ease; }
-    ol.work li::before {
-      content: "";
-      position: absolute;
-      left: -12px;
-      top: 0;
-      bottom: 0;
-      width: 4px;
-      border-radius: 2px;
-      background: var(--c, var(--accent));
-      transform: scaleY(0);
-      transform-origin: top;
-      transition: transform 0.25s ease;
-    }
     ol.work li:nth-child(1) { --c: #9a3b1f; }
     ol.work li:nth-child(2) { --c: #3a8f7b; }
     ol.work li:nth-child(3) { --c: #d98b3a; }
     ol.work li:nth-child(4) { --c: #4f6fb5; }
-    ol.work li:hover::before,
-    ol.work li:focus-within::before { transform: scaleY(1); }
-    ol.work li:hover { background: rgba(0, 0, 0, 0.035); }
     ol.work a { transition: transform 0.2s ease; }
     ol.work li:hover a { transform: translateX(4px); }
     ol.work li:hover .n { color: var(--c, var(--accent)); }
@@ -144,22 +120,16 @@
         --rule: #3a372f;
         --accent: #e0825f;
       }
-      ol.work li:hover { background: rgba(255, 255, 255, 0.04); }
     }
     ol.work {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 28px 18px;
-      border-top: 0;
       padding-top: 4px;
     }
-    ol.work li { border-bottom: 0; background: none; }
-    ol.work li::before { display: none; }
-    ol.work li:hover { background: none; }
     ol.work li:hover a { transform: translateY(-3px); }
     ol.work a { padding: 0; }
     ol.work .thumb {
-      float: none;
       margin: 0 0 14px;
       width: 100%;
       border-radius: 6px;
@@ -208,7 +178,7 @@
     <ol class="work">
       <li>
         <a href="https://www.shouldipaymystudentloan.co.uk/">
-          <img class="thumb" src="img/loan.png" width="1200" height="750" loading="lazy" alt="Screenshot of the student loan calculator">
+          <img class="thumb" src="img/loan.png" width="720" height="450" loading="lazy" alt="">
           <span class="n">01</span>
           <span class="title">Should I Pay My Student Loan?</span>
           <span class="desc">A calculator comparing repaying a UK student loan with investing the money instead.</span>
@@ -216,7 +186,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/turing-lab/">
-          <img class="thumb" src="img/turing-lab.png" width="1200" height="750" loading="lazy" alt="Screenshot of the Turing Lab">
+          <img class="thumb" src="img/turing-lab.png" width="496" height="496" loading="lazy" alt="">
           <span class="n">02</span>
           <span class="title">Turing Lab</span>
           <span class="desc">An interactive explainer of how Turing patterns form inspired by work I did as an undergrad.</span>
@@ -224,7 +194,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/word-chain/">
-          <img class="thumb" src="img/word-chain.png" width="1200" height="750" loading="lazy" alt="Screenshot of Word Chain">
+          <img class="thumb" src="img/word-chain.png" width="500" height="500" loading="lazy" alt="">
           <span class="n">03</span>
           <span class="title">Word Chain</span>
           <span class="desc">A game I originally invented for long car rides and recreated online. Add or change one letter at a time to create a word chain.</span>
@@ -232,7 +202,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/flight-lab/">
-          <img class="thumb" src="img/flight-lab.png" width="1200" height="750" loading="lazy" alt="Screenshot of Flight Lab">
+          <img class="thumb" src="img/flight-lab.png" width="320" height="320" loading="lazy" alt="">
           <span class="n">04</span>
           <span class="title">Flight Lab</span>
           <span class="desc">The maths of how a frisbee flies, with simulations you can throw yourself.</span>
@@ -240,7 +210,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/bowling-lab/">
-          <img class="thumb" src="img/bowling-lab.png" width="300" height="300" loading="lazy" alt="A cricket ball from Bowling Lab">
+          <img class="thumb" src="img/bowling-lab.png" width="300" height="300" loading="lazy" alt="">
           <span class="n">05</span>
           <span class="title">Bowling Lab</span>
           <span class="desc">The physics of why a cricket ball swings and seams, with deliveries you can bowl yourself.</span>
@@ -248,7 +218,7 @@
       </li>
       <li>
         <a href="https://wibolton.github.io/uku-results/">
-          <img class="thumb" src="img/uk-ultimate-results.png" width="1200" height="750" loading="lazy" alt="Screenshot of UK Ultimate Results">
+          <img class="thumb" src="img/uk-ultimate-results.png" width="720" height="450" loading="lazy" alt="">
           <span class="n">06</span>
           <span class="title">UK Ultimate Results</span>
           <span class="desc">Every UK Ultimate tournament, standing and score I could find, searchable by club, season and division.</span>
